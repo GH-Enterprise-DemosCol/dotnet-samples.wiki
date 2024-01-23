@@ -1,0 +1,2 @@
+- Windows Server
+- SQL Server
